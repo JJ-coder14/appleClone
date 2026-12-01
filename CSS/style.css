@@ -38,3 +38,19 @@
   background-color: #000;
   height: 580px;
 }
+
+/* ===== SIXTH SECTION – left (MacBook Pro) ===== */
+.macbook-left-side-wrapper{
+  background: url('../img/home/macbook-pro.jpg');
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: auto 60%;
+  color: #111;
+  height: 580px;
+}
+
+.macbook-left-side-wrapper .model{
+  color: #86868b;
+  font-size: 17px;
+}
