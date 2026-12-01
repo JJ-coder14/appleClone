@@ -1,0 +1,40 @@
+.left-side-wrapper{
+  background: url('../img/home/watch-series-5.jpg');
+  background-position: center;
+  background-size: cover;
+  height: 580px;
+}
+
+.right-side-wrapper{
+  background: url('../img/home/apple-card.jpg');
+  background-position: center;
+  background-size: cover;
+  height: 580px;
+}
+
+.link-wrapper ul li a{
+  text-decoration: none;
+}
+
+.link-wrapper ul li a::after{
+  font-family: "FontAwesome";
+  content: "\f105";
+  font-weight: lighter;
+  padding-left: 10px;
+}
+
+
+.tv-left-side-wrapper{
+  background: url('../img/home/apple-tv-background.jpg');
+  background-position: center;
+  background-size: cover;
+  height: 580px;
+}
+
+.airpod-right-side-wrapper{
+  background: url('../img/home/air-pods.jpg');
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-color: #000;
+  height: 580px;
+}
